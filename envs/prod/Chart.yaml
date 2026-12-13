@@ -4,4 +4,4 @@ version: 1.0.0
 dependencies:
   - name: saludo-service
     repository: oci://ghcr.io/genesisdaniela/charts
-    version: 1.0.1
+    version: 1.0.3
