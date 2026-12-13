@@ -1,0 +1,4 @@
+saludo-service:
+  config:
+    SALUDO_ENTORNO: dev
+    LOGGING_LEVEL_CO_COM_UNISABANA: DEBUG
