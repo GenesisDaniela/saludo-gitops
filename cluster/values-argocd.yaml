@@ -1,0 +1,10 @@
+configs:
+  cm:
+    timeout.reconciliation: 60s
+    timeout.reconciliation.jitter: 0s
+
+dex:
+  enabled: false
+
+notifications:
+  enabled: false
